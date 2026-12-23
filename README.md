@@ -1,3 +1,5 @@
+[![CI](https://github.com/prakash111/online-android-apk-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/prakash111/online-android-apk-editor/actions/workflows/ci.yml)
+
 🚀 Online Android APK Editor (Web-Based) – Edit APK Files Without Android Studio
 
 Welcome to the Online Android APK Editor, a powerful web-based tool that allows you to edit Android APK files directly in your browser without installing heavy software like Android Studio.
